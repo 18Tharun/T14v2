@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     # - OPENAI_BASE_URL: the Azure/OpenAI-compatible endpoint (provided during hackathon)
     # - OPENAI_API_KEY: the API key (provided during hackathon)
     # - OPENAI_CHAT_MODEL: which chat model to use for answering (e.g. DeepSeek-V3)
-    openai_base_url: str = "https://genailab.tcs.in"
+    openai_base_url: str = ""
     openai_api_key: str = "YOUR_HACKATHON_API_KEY_HERE"
     openai_chat_model: str = "azure_ai/genailab-maas-DeepSeek-V3-0324"
 
@@ -29,7 +29,7 @@ class Settings(BaseSettings):
 
     # Pinecone
     # Pinecone is used as the vector DB for semantic search.
-    pinecone_api_key: str = "pcsk_65Bxcf_2x4hCVqmdFrX4UvViNYdbakZyc3GMYsxPMVLzSjhz3rL8c6pmeFSTqsgo3kgZvV"
+    pinecone_api_key: str = ""
     pinecone_index: str = "hackathon-rag"
     pinecone_host: str = ""
     pinecone_cloud: str = "aws"
