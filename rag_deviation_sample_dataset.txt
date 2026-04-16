@@ -1,0 +1,93 @@
+
+AI-Assisted Manufacturing Deviation & Approval Workflow - Sample Dataset
+
+--- RECORD 1 ---
+Deviation ID: DEV-001
+Type: Process Parameter Deviation
+Plant: Bangalore Plant 1
+Line: Assembly Line A
+Trigger: Temperature exceeded threshold during molding
+Requested By: Production Supervisor
+Description: Molding temperature exceeded 220C limit for 15 minutes due to sensor drift
+Immediate Action: Adjusted temperature manually and continued production
+AI Suggested Justification: Historical data shows similar deviations with no impact on product integrity when duration < 20 minutes
+Risk Score: Medium
+Quality Impact: Low probability of defect
+Approval Required From: Quality Head, Engineering Lead
+Status: Pending Approval
+
+--- RECORD 2 ---
+Deviation ID: DEV-002
+Type: Machine Calibration Override
+Plant: Bangalore Plant 2
+Line: CNC Line B
+Trigger: Calibration overdue by 2 days
+Requested By: Maintenance Lead
+Description: Calibration deferred due to spare part unavailability
+Immediate Action: Continued operation under monitored conditions
+AI Suggested Justification: Machine variance within acceptable tolerance based on last 10 calibration logs
+Risk Score: High
+Quality Impact: Potential dimensional inaccuracies
+Approval Required From: Engineering Lead, Quality Assurance
+Status: Approved with Conditions
+
+--- RECORD 3 ---
+Deviation ID: DEV-003
+Type: Supplier Material Exception
+Plant: Bangalore Plant 1
+Line: Packaging Unit
+Trigger: Approved supplier stock unavailable
+Requested By: Supply Chain Lead
+Description: Alternate supplier material used temporarily
+Immediate Action: Batch segregation and additional inspection initiated
+AI Suggested Justification: Alternate supplier previously approved under emergency conditions
+Risk Score: Medium
+Quality Impact: Requires additional QC validation
+Approval Required From: Quality Head, Compliance Officer
+Status: Rejected
+
+--- RECORD 4 ---
+Deviation ID: DEV-004
+Type: Maintenance Deferral
+Plant: Bangalore Plant 3
+Line: Welding Line C
+Trigger: Scheduled maintenance skipped
+Requested By: Production Manager
+Description: Maintenance postponed to meet urgent delivery deadlines
+Immediate Action: Increased monitoring frequency
+AI Suggested Justification: Failure probability low for next 48 hours based on predictive maintenance model
+Risk Score: Medium
+Quality Impact: Minimal short-term impact
+Approval Required From: Engineering Lead
+Status: Approved
+
+--- RECORD 5 ---
+Deviation ID: DEV-005
+Type: Production Re-routing
+Plant: Bangalore Plant 2
+Line: Line D to Line E
+Trigger: Machine breakdown
+Requested By: Production Supervisor
+Description: Production shifted to alternate line with different configuration
+Immediate Action: Adjusted process parameters
+AI Suggested Justification: Historical runs show 98% yield on alternate line
+Risk Score: Low
+Quality Impact: Negligible
+Approval Required From: Production Head, Quality Assurance
+Status: Approved
+
+--- RECORD 6 ---
+Deviation ID: DEV-006
+Type: Batch Release Hold
+Plant: Bangalore Plant 1
+Line: Final Inspection
+Trigger: Quality inspection anomaly
+Requested By: Quality Inspector
+Description: Minor visual defects observed in 5% of batch
+Immediate Action: Batch placed on hold for review
+AI Suggested Justification: Similar cases passed after rework
+Risk Score: High
+Quality Impact: Potential customer rejection
+Approval Required From: Quality Head, Compliance Officer
+Status: Under Review
+

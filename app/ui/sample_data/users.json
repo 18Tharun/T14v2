@@ -1,0 +1,26 @@
+[
+  {
+    "name": "John Smith",
+    "role": "Plant Manager"
+  },
+  {
+    "name": "Sarah Johnson",
+    "role": "Quality Head"
+  },
+  {
+    "name": "Mike Wilson",
+    "role": "Production Supervisor"
+  },
+  {
+    "name": "Lisa Chen",
+    "role": "Engineering Lead"
+  },
+  {
+    "name": "David Kumar",
+    "role": "Supply Chain Lead"
+  },
+  {
+    "name": "Anna Rodriguez",
+    "role": "Compliance Officer"
+  }
+]

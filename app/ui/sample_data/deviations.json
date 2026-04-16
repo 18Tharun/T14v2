@@ -1,0 +1,631 @@
+[
+  {
+    "id": "DEV-001",
+    "type": "Production Re-routing",
+    "urgency": "High",
+    "impact_areas": [
+      "Quality"
+    ],
+    "plant_line": "Plant C - Line 1",
+    "product_batch": "PROD-003-2187",
+    "parameter_affected": "Pressure",
+    "expected_duration": 3,
+    "current_value": "45.33",
+    "requested_value": "61.14",
+    "justification": "Supplier delivery delay requires alternative material usage with proper documentation",
+    "description": "Temperature deviation in pasteurization process due to equipment sensor calibration",
+    "status": "Closed",
+    "created_date": "2026-03-29T14:00:56.591459",
+    "due_date": "2026-04-08T14:00:56.591459",
+    "created_by": "Lisa Chen",
+    "risk_score": 7,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 3,
+        "safety_risk": 2,
+        "delivery_risk": 1,
+        "compliance_risk": 2
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Compliant",
+      "estimated_impact": "$2,854"
+    },
+    "compliance_references": [
+      "FSSAI-2.3.4",
+      "ISO-22000-7.2.1",
+      "SOP-PROD-005"
+    ]
+  },
+  {
+    "id": "DEV-002",
+    "type": "Process Parameter",
+    "urgency": "High",
+    "impact_areas": [
+      "Cost"
+    ],
+    "plant_line": "Plant A - Line 2",
+    "product_batch": "PROD-003-6046",
+    "parameter_affected": "Viscosity",
+    "expected_duration": 60,
+    "current_value": "73.67",
+    "requested_value": "46.95",
+    "justification": "Preventive maintenance scheduling requires temporary production re-routing",
+    "description": "Production line speed adjustment to meet urgent delivery requirements",
+    "status": "Rejected",
+    "created_date": "2026-03-19T14:00:56.591459",
+    "due_date": "2026-03-22T14:00:56.591459",
+    "created_by": "Lisa Chen",
+    "risk_score": 8,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 3,
+        "safety_risk": 5,
+        "delivery_risk": 2,
+        "compliance_risk": 3
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Compliant",
+      "estimated_impact": "$4,863"
+    },
+    "compliance_references": [
+      "FSSAI-2.3.4",
+      "GMP-Section-4.2",
+      "ISO-9001-8.2.3"
+    ],
+    "approved_by": "John Smith",
+    "approved_date": "2026-03-20T05:00:56.591459"
+  },
+  {
+    "id": "DEV-003",
+    "type": "Supplier Material",
+    "urgency": "Critical",
+    "impact_areas": [
+      "Cost"
+    ],
+    "plant_line": "Plant C - Line 1",
+    "product_batch": "PROD-002-1234",
+    "parameter_affected": "Pressure",
+    "expected_duration": 6,
+    "current_value": "89.36",
+    "requested_value": "76.41",
+    "justification": "Equipment malfunction requires temporary parameter adjustment to maintain production schedule",
+    "description": "Production line speed adjustment to meet urgent delivery requirements",
+    "status": "Draft",
+    "created_date": "2026-04-11T14:00:56.591459",
+    "due_date": "2026-04-17T14:00:56.591459",
+    "created_by": "David Kumar",
+    "risk_score": 7,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 5,
+        "safety_risk": 1,
+        "delivery_risk": 5,
+        "compliance_risk": 5
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Compliant",
+      "estimated_impact": "$41,939"
+    },
+    "compliance_references": [
+      "SOP-PROD-005",
+      "FSSAI-2.3.4"
+    ]
+  },
+  {
+    "id": "DEV-004",
+    "type": "Maintenance Deferral",
+    "urgency": "Medium",
+    "impact_areas": [
+      "Cost",
+      "Safety"
+    ],
+    "plant_line": "Plant B - Line 1",
+    "product_batch": "PROD-004-9309",
+    "parameter_affected": "pH Level",
+    "expected_duration": 146,
+    "current_value": "35.12",
+    "requested_value": "23.00",
+    "justification": "Raw material quality variation necessitates processing parameter modification",
+    "description": "Moisture content tolerance relaxation for incoming raw material batch",
+    "status": "Rejected",
+    "created_date": "2026-04-07T14:00:56.591459",
+    "due_date": "2026-04-16T14:00:56.591459",
+    "created_by": "Sarah Johnson",
+    "risk_score": 2,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 2,
+        "safety_risk": 1,
+        "delivery_risk": 4,
+        "compliance_risk": 3
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Requires Review",
+      "estimated_impact": "$25,304"
+    },
+    "compliance_references": [
+      "FSSAI-2.1.1",
+      "ISO-22000-7.2.1",
+      "GMP-Section-4.2"
+    ],
+    "approved_by": "Mike Wilson",
+    "approved_date": "2026-04-08T07:00:56.591459"
+  },
+  {
+    "id": "DEV-005",
+    "type": "Supplier Material",
+    "urgency": "High",
+    "impact_areas": [
+      "Cost",
+      "Safety",
+      "Quality"
+    ],
+    "plant_line": "Plant B - Line 2",
+    "product_batch": "PROD-003-4740",
+    "parameter_affected": "Moisture Content",
+    "expected_duration": 150,
+    "current_value": "22.09",
+    "requested_value": "22.45",
+    "justification": "Supplier delivery delay requires alternative material usage with proper documentation",
+    "description": "Moisture content tolerance relaxation for incoming raw material batch",
+    "status": "Closed",
+    "created_date": "2026-04-09T14:00:56.591459",
+    "due_date": "2026-04-17T14:00:56.591459",
+    "created_by": "John Smith",
+    "risk_score": 7,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 4,
+        "safety_risk": 2,
+        "delivery_risk": 1,
+        "compliance_risk": 3
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Conditional",
+      "estimated_impact": "$23,103"
+    },
+    "compliance_references": [
+      "ISO-22000-7.2.1",
+      "HACCP-CCP-2"
+    ]
+  },
+  {
+    "id": "DEV-006",
+    "type": "Maintenance Deferral",
+    "urgency": "Critical",
+    "impact_areas": [
+      "Cost",
+      "Compliance"
+    ],
+    "plant_line": "Plant B - Line 1",
+    "product_batch": "PROD-003-7191",
+    "parameter_affected": "Flow Rate",
+    "expected_duration": 134,
+    "current_value": "29.71",
+    "requested_value": "75.66",
+    "justification": "Quality improvement initiative requires experimental parameter testing",
+    "description": "pH level modification for product formulation optimization",
+    "status": "Rejected",
+    "created_date": "2026-03-20T14:00:56.591459",
+    "due_date": "2026-03-26T14:00:56.591459",
+    "created_by": "Lisa Chen",
+    "risk_score": 7,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 4,
+        "safety_risk": 3,
+        "delivery_risk": 2,
+        "compliance_risk": 3
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Requires Review",
+      "estimated_impact": "$42,449"
+    },
+    "compliance_references": [
+      "FSSAI-2.3.4",
+      "SOP-PROD-005",
+      "SOP-QUAL-001"
+    ],
+    "approved_by": "Mike Wilson",
+    "approved_date": "2026-03-22T08:00:56.591459"
+  },
+  {
+    "id": "DEV-007",
+    "type": "Machine Calibration",
+    "urgency": "Critical",
+    "impact_areas": [
+      "Quality",
+      "Compliance"
+    ],
+    "plant_line": "Plant B - Line 1",
+    "product_batch": "PROD-002-5731",
+    "parameter_affected": "Pressure",
+    "expected_duration": 22,
+    "current_value": "51.09",
+    "requested_value": "27.77",
+    "justification": "Preventive maintenance scheduling requires temporary production re-routing",
+    "description": "Production line speed adjustment to meet urgent delivery requirements",
+    "status": "Pending Approval",
+    "created_date": "2026-03-27T14:00:56.591459",
+    "due_date": "2026-03-29T14:00:56.591459",
+    "created_by": "Sarah Johnson",
+    "risk_score": 2,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 4,
+        "safety_risk": 5,
+        "delivery_risk": 4,
+        "compliance_risk": 2
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Compliant",
+      "estimated_impact": "$13,089"
+    },
+    "compliance_references": [
+      "HACCP-CCP-2"
+    ]
+  },
+  {
+    "id": "DEV-008",
+    "type": "Quality Tolerance",
+    "urgency": "Medium",
+    "impact_areas": [
+      "Delivery",
+      "Safety"
+    ],
+    "plant_line": "Plant C - Line 1",
+    "product_batch": "PROD-004-9331",
+    "parameter_affected": "pH Level",
+    "expected_duration": 38,
+    "current_value": "77.31",
+    "requested_value": "99.24",
+    "justification": "Equipment malfunction requires temporary parameter adjustment to maintain production schedule",
+    "description": "Pressure reduction in drying process to accommodate equipment limitations",
+    "status": "Draft",
+    "created_date": "2026-04-07T14:00:56.591459",
+    "due_date": "2026-04-17T14:00:56.591459",
+    "created_by": "Anna Rodriguez",
+    "risk_score": 8,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 3,
+        "safety_risk": 3,
+        "delivery_risk": 3,
+        "compliance_risk": 3
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Requires Review",
+      "estimated_impact": "$34,290"
+    },
+    "compliance_references": [
+      "ISO-9001-8.2.3",
+      "SOP-PROD-005"
+    ]
+  },
+  {
+    "id": "DEV-009",
+    "type": "Quality Tolerance",
+    "urgency": "Medium",
+    "impact_areas": [
+      "Safety"
+    ],
+    "plant_line": "Plant B - Line 2",
+    "product_batch": "PROD-002-7327",
+    "parameter_affected": "pH Level",
+    "expected_duration": 2,
+    "current_value": "75.37",
+    "requested_value": "47.40",
+    "justification": "Supplier delivery delay requires alternative material usage with proper documentation",
+    "description": "Pressure reduction in drying process to accommodate equipment limitations",
+    "status": "Rejected",
+    "created_date": "2026-03-29T14:00:56.591459",
+    "due_date": "2026-04-07T14:00:56.591459",
+    "created_by": "Anna Rodriguez",
+    "risk_score": 1,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 5,
+        "safety_risk": 5,
+        "delivery_risk": 4,
+        "compliance_risk": 5
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Requires Review",
+      "estimated_impact": "$33,969"
+    },
+    "compliance_references": [
+      "SOP-PROD-005",
+      "FSSAI-2.1.1",
+      "HACCP-CCP-2"
+    ],
+    "approved_by": "Mike Wilson",
+    "approved_date": "2026-03-31T12:00:56.591459"
+  },
+  {
+    "id": "DEV-010",
+    "type": "Quality Tolerance",
+    "urgency": "High",
+    "impact_areas": [
+      "Quality",
+      "Cost",
+      "Safety"
+    ],
+    "plant_line": "Plant C - Line 1",
+    "product_batch": "PROD-001-6273",
+    "parameter_affected": "Viscosity",
+    "expected_duration": 85,
+    "current_value": "71.60",
+    "requested_value": "25.55",
+    "justification": "Supplier delivery delay requires alternative material usage with proper documentation",
+    "description": "Flow rate adjustment to compensate for viscosity changes in raw material",
+    "status": "Closed",
+    "created_date": "2026-04-14T14:00:56.591459",
+    "due_date": "2026-04-28T14:00:56.591459",
+    "created_by": "Lisa Chen",
+    "risk_score": 9,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 5,
+        "safety_risk": 5,
+        "delivery_risk": 4,
+        "compliance_risk": 5
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Conditional",
+      "estimated_impact": "$47,009"
+    },
+    "compliance_references": [
+      "GMP-Section-4.2",
+      "HACCP-CCP-2",
+      "ISO-9001-8.2.3"
+    ]
+  },
+  {
+    "id": "DEV-011",
+    "type": "Maintenance Deferral",
+    "urgency": "High",
+    "impact_areas": [
+      "Delivery",
+      "Safety"
+    ],
+    "plant_line": "Plant B - Line 2",
+    "product_batch": "PROD-002-6950",
+    "parameter_affected": "Viscosity",
+    "expected_duration": 146,
+    "current_value": "59.69",
+    "requested_value": "61.61",
+    "justification": "Quality improvement initiative requires experimental parameter testing",
+    "description": "Production line speed adjustment to meet urgent delivery requirements",
+    "status": "Draft",
+    "created_date": "2026-04-16T14:00:56.591459",
+    "due_date": "2026-04-25T14:00:56.591459",
+    "created_by": "Sarah Johnson",
+    "risk_score": 10,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 3,
+        "safety_risk": 3,
+        "delivery_risk": 5,
+        "compliance_risk": 3
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Compliant",
+      "estimated_impact": "$34,716"
+    },
+    "compliance_references": [
+      "FSSAI-2.1.1",
+      "ISO-22000-7.2.1"
+    ]
+  },
+  {
+    "id": "DEV-012",
+    "type": "Production Re-routing",
+    "urgency": "Low",
+    "impact_areas": [
+      "Cost"
+    ],
+    "plant_line": "Plant B - Line 1",
+    "product_batch": "PROD-001-9870",
+    "parameter_affected": "pH Level",
+    "expected_duration": 11,
+    "current_value": "27.82",
+    "requested_value": "74.66",
+    "justification": "Urgent customer order requires accelerated processing with controlled risk",
+    "description": "Production line speed adjustment to meet urgent delivery requirements",
+    "status": "Approved",
+    "created_date": "2026-04-16T14:00:56.591459",
+    "due_date": "2026-04-23T14:00:56.591459",
+    "created_by": "Anna Rodriguez",
+    "risk_score": 3,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 1,
+        "safety_risk": 4,
+        "delivery_risk": 5,
+        "compliance_risk": 3
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Conditional",
+      "estimated_impact": "$46,260"
+    },
+    "compliance_references": [
+      "HACCP-CCP-2",
+      "FSSAI-2.1.1",
+      "ISO-9001-8.2.3"
+    ],
+    "approved_by": "David Kumar",
+    "approved_date": "2026-04-18T15:00:56.591459"
+  },
+  {
+    "id": "DEV-013",
+    "type": "Quality Tolerance",
+    "urgency": "Medium",
+    "impact_areas": [
+      "Cost"
+    ],
+    "plant_line": "Plant A - Line 2",
+    "product_batch": "PROD-002-2477",
+    "parameter_affected": "pH Level",
+    "expected_duration": 2,
+    "current_value": "46.90",
+    "requested_value": "43.75",
+    "justification": "Supplier delivery delay requires alternative material usage with proper documentation",
+    "description": "Temperature deviation in pasteurization process due to equipment sensor calibration",
+    "status": "Approved",
+    "created_date": "2026-04-08T14:00:56.591459",
+    "due_date": "2026-04-12T14:00:56.591459",
+    "created_by": "Mike Wilson",
+    "risk_score": 3,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 3,
+        "safety_risk": 2,
+        "delivery_risk": 5,
+        "compliance_risk": 2
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Conditional",
+      "estimated_impact": "$30,496"
+    },
+    "compliance_references": [
+      "GMP-Section-4.2",
+      "FSSAI-2.1.1"
+    ],
+    "approved_by": "David Kumar",
+    "approved_date": "2026-04-10T09:00:56.591459"
+  },
+  {
+    "id": "DEV-014",
+    "type": "Quality Tolerance",
+    "urgency": "Medium",
+    "impact_areas": [
+      "Delivery",
+      "Safety"
+    ],
+    "plant_line": "Plant C - Line 1",
+    "product_batch": "PROD-005-4452",
+    "parameter_affected": "Timing",
+    "expected_duration": 116,
+    "current_value": "39.98",
+    "requested_value": "78.90",
+    "justification": "Equipment malfunction requires temporary parameter adjustment to maintain production schedule",
+    "description": "Moisture content tolerance relaxation for incoming raw material batch",
+    "status": "Draft",
+    "created_date": "2026-03-25T14:00:56.591459",
+    "due_date": "2026-04-05T14:00:56.591459",
+    "created_by": "David Kumar",
+    "risk_score": 9,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 2,
+        "safety_risk": 3,
+        "delivery_risk": 1,
+        "compliance_risk": 5
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Conditional",
+      "estimated_impact": "$49,845"
+    },
+    "compliance_references": [
+      "ISO-22000-7.2.1",
+      "GMP-Section-4.2",
+      "SOP-QUAL-001"
+    ]
+  },
+  {
+    "id": "DEV-015",
+    "type": "Machine Calibration",
+    "urgency": "High",
+    "impact_areas": [
+      "Cost"
+    ],
+    "plant_line": "Plant A - Line 2",
+    "product_batch": "PROD-001-7727",
+    "parameter_affected": "Flow Rate",
+    "expected_duration": 104,
+    "current_value": "72.32",
+    "requested_value": "88.77",
+    "justification": "Raw material quality variation necessitates processing parameter modification",
+    "description": "pH level modification for product formulation optimization",
+    "status": "Pending Approval",
+    "created_date": "2026-04-14T14:00:56.591459",
+    "due_date": "2026-04-27T14:00:56.591459",
+    "created_by": "Anna Rodriguez",
+    "risk_score": 1,
+    "ai_analysis": {
+      "risk_assessment": {
+        "quality_risk": 5,
+        "safety_risk": 5,
+        "delivery_risk": 4,
+        "compliance_risk": 4
+      },
+      "recommendations": [
+        "Implement additional quality checks during deviation period",
+        "Document all parameter changes for audit trail",
+        "Notify quality assurance team for increased monitoring"
+      ],
+      "compliance_status": "Requires Review",
+      "estimated_impact": "$10,869"
+    },
+    "compliance_references": [
+      "HACCP-CCP-2",
+      "ISO-9001-8.2.3"
+    ]
+  }
+]
